@@ -17,4 +17,4 @@ All the user needs to do is send an SMS stating the city name to the provided nu
 
 [Video Pitch](https://drive.google.com/open?id=14YS-RhMQVaad_1aad70tIitIAJXkNvW9)
 
-[Final Presentation](https://drive.google.com/file/d/1cs7SONNThvD2cY39vnCxZXNEjsPQBzA1/view?usp=sharing)
+[Final Presentation](https://drive.google.com/open?id=1D8RJYM-5tV--BbqPVphyV2HfbqBzmh6V)
