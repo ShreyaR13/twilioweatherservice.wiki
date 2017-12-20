@@ -16,3 +16,5 @@ All the user needs to do is send an SMS stating the city name to the provided nu
 [Prototype](https://github.com/ShreyaR13/FinalProject-WeatherWiki/wiki/Prototype-of-the-service)
 
 [Video Pitch](https://drive.google.com/open?id=14YS-RhMQVaad_1aad70tIitIAJXkNvW9)
+
+[Final Presentation](https://drive.google.com/file/d/1cs7SONNThvD2cY39vnCxZXNEjsPQBzA1/view?usp=sharing)
